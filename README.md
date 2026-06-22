@@ -17,15 +17,12 @@ The primary objective is to evaluate whether longitudinal blood test trends and 
 
 ---
 
-### Scripts
+## Scripts
 
-#### `model_development_and_testing.R`
-
-Develops and evaluates Logistic Regression, XGBoost, LightGBM, and Random Forest models for CRC early detection using longitudinal EHR data.
-
-#### `odds_ratio_plots.R`
-
-Generates odds ratio plots for the manuscript.
+| Script | Description |
+|----------|----------|
+| [model_development_and_testing.R](model_development_and_testing.R) | Model training, testing, evaluation, and interpretation. |
+| [odds_ratio_plots.R](odds_ratio_plots.R) | Odds ratio calculation and visualisation. |
 
 ---
 
